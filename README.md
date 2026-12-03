@@ -2,8 +2,7 @@
 ## Project Overview
 A housing platform that connects people looking for rental or shared accommodation with suitable housing options and compatible roommates, while helping property owners and agents reach potential tenants in Egypt.
 ## Team members
-- Reta Wagih Zaki (Team Leader)
-- Elham Mohamed Fathy
+- Elham Mohamed Fathy (Team Leader)
 - Yomna Ali Mahmoud
 - Nesma Mohamed Bedewy
 - Mariam Beshoi Telmeez
@@ -34,4 +33,5 @@ Eng/Mohamed Abo Kamar
 - **Secondary Users:** Landlords and real estate agents.
 ## Project plan 
 5 Weeks
-
+## Project Link
+https://www.figma.com/design/bBDeAL2yz4KrWfUwH10W5V/Maskan-me?node-id=749-2385&t=pslgmAtloYCBPf3M-1
